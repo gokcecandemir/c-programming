@@ -1,10 +1,10 @@
-C Programming Journey 💻
+# C Programming Journey 
 
 Welcome to my C programming repository!
 
 This repository documents my journey of learning C, strengthening my programming fundamentals, and developing my problem-solving skills.
 
-Topics Covered
+# Topics Covered
 
 Variables and Data Types
 
@@ -24,7 +24,7 @@ Arrays
 
 Topics will be added as I progress.
 
-Goals
+# Goals
 
 Build strong foundations in C programming.
 
@@ -34,6 +34,6 @@ Prepare for competitive programming and computer science olympiads.
 
 Write cleaner and more efficient code.
 
-Progress
+# Progress
 
 This repository is a work in progress. I update it as I learn new concepts and solve programming problems.
