@@ -30,16 +30,21 @@ int main() {
     // " %c" → Skips reading new line character
 
     printf("Enter your name: ");
-    scanf("%s", &name);
+    scanf("%s", name);
+    // name dizi olduğu için adresin kendisidir
 
     //printf("Enter your full name: ");
     // scanf("%s", &name); scanf can't read any whitespaces
+    //scanf boşluğu görünce okumayı bırakır
+
 
     // solution for this:
     getchar();
     printf("Enter your full name: ");
     fgets(name, sizeof(name), stdin); //file get string
-
+    name[strlen(name) - 1] = '\0';
+   
+    //fgets scanf("%s") aksine boşlukları okuyabilir
     
     printf("%d\n", age);
     printf("%.2f\n", gpa);
@@ -53,8 +58,9 @@ int main() {
     
     /*&age → Dairenin adresi. scanf kullanıcıdan aldığı değeri bellekteki 
     doğru yere yazmak zorunda. scanf -> adrese yeni değer yaz */
-
+    
     return 0;
+
 }
 
 
